@@ -1,81 +1,171 @@
-# FileSure — Company Search
+# FileSure — Indian Company Search
 
-A responsive React application for searching a company/LLP CSV by current name, previous name, or registration number. It includes typo-tolerant matching, state/status filters, sorting, company detail views, CSV upload, and helpful empty states.
+**A fast, intelligent company search application built to find Indian companies and LLPs using company names, previous names, or registration numbers.**
 
-## Important: add the official assignment dataset
+<p align="center">
+  <a href="https://filesure-company-search-rho-eight.vercel.app">
+    <strong>🚀 OPEN LIVE APPLICATION</strong>
+  </a>
+</p>
 
-The official `companies.csv` file is **not included** in this ZIP because the assignment download endpoint could not be reached from the build environment. Do not submit fabricated company records.
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Deployed-success?style=for-the-badge" alt="Deployed status">
+  <img src="https://img.shields.io/badge/Records-600-blue?style=for-the-badge" alt="600 records">
+  <img src="https://img.shields.io/badge/Framework-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Build-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+</p>
 
-1. Download the CSV from https://careers.filesure.in/public/data/companies.csv
-2. Either:
-   - Place it at `public/companies.csv` before running/building (recommended), or
-   - Open the app and use **Upload CSV**. The app will cache the uploaded records in your browser's local storage.
-3. Check that the dataset columns include a company name and/or CIN/LLPIN. The importer recognises common header variants for old name, number, state, status, type, incorporation date and address.
+---
 
-## Run locally
+## 📌 About the Project
 
-Install Node.js LTS (18 or newer), then open this folder in VS Code.
+FileSure is a company discovery tool designed to make searching through Indian company and LLP records simple and efficient.
+
+Users can search using a company's current name, former name, or CIN/LLPIN. The application supports typo-tolerant search, filters, and detailed company information to help users identify the correct record.
+
+## ✨ Key Features
+
+- **Smart Search:** Search by current company name, previous name, or CIN/LLPIN.
+- **Typo Tolerance:** Find relevant companies even when search terms contain spelling mistakes.
+- **Previous Name Search:** Discover companies using their former registered names.
+- **State Filter:** Narrow results by state.
+- **Company Status Filter:** Filter records by their current status.
+- **Company Details:** View additional information to distinguish similar company records.
+- **Helpful Empty State:** Get guidance when no matching results are found.
+- **Responsive Interface:** Designed to work across desktop and mobile screens.
+- **CSV Support:** Load the company dataset and upload a compatible CSV file.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React | User interface |
+| Vite | Development server and build tool |
+| JavaScript | Application logic |
+| Fuse.js | Fuzzy search |
+| PapaParse | CSV parsing |
+| Lucide React | Interface icons |
+| CSS | Responsive styling |
+| Vercel | Deployment |
+| GitHub | Source code management |
+
+## 🚀 Live Demo
+
+**Try the application here:**
+
+https://filesure-company-search-rho-eight.vercel.app
+
+## 📸 Application Preview
+
+Add screenshots of your actual deployed application here.
+
+<!-- Replace this section with screenshots once added to the repository. -->
+
+## 💻 Run Locally
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/nischayskth-commits/filesure-company-search.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd filesure-company-search
+```
+
+**3. Install dependencies**
 
 ```bash
 npm install
+```
+
+**4. Start the development server**
+
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite, usually http://localhost:5173.
+**5. Open the application**
 
-## Production build
+Visit:
+
+```text
+http://localhost:5173
+```
+
+### Build for Production
 
 ```bash
 npm run build
-npm run preview
 ```
 
-The production-ready site is generated in `dist/`.
+The production-ready files will be generated in the `dist` directory.
 
-## Deploy free on Vercel
-
-1. Create a public GitHub repository.
-2. Upload/push the contents of this project folder to the repository root.
-3. If you want the dataset to load automatically for every visitor, add the official CSV as `public/companies.csv` and commit it. (Confirm the assignment's data-sharing expectations before making the dataset public.)
-4. In Vercel, import the GitHub repository.
-5. Framework preset: **Vite**. Build command: `npm run build`. Output directory: `dist`.
-6. Deploy, then open the public URL in an incognito window and test it.
-
-## Search design
-
-Fuse.js searches weighted fields:
-- Current company name (highest weight)
-- Previous/old company name
-- CIN / LLPIN / registration number
-- State and status (lower weight)
-
-The app uses a fuzzy threshold of `0.38`, ignores character position, and supports partial matching. Review and tune this threshold against the supplied 600-row dataset and test near-twin company names before submission.
-
-## Data handling
-
-CSV parsing is performed in the browser with Papa Parse. The dataset is not uploaded to a backend. An uploaded dataset is stored in browser local storage where possible. If storage is unavailable or full, the app still works for the current session.
-
-## Project structure
+## 📂 Project Structure
 
 ```text
 filesure-company-search/
-├── ai-chats/
-│   └── README.md
+│
 ├── public/
+│   └── companies.csv
+│
 ├── src/
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── styles.css
+│
+├── ai-chats/
+│
 ├── index.html
 ├── package.json
-└── vite.config.js
+├── package-lock.json
+├── vite.config.js
+├── .gitignore
+└── README.md
 ```
 
-## Before submitting
+## 📊 Dataset
 
-- Add the official dataset and confirm the exact column mapping.
-- Test correctly spelled names, misspellings, old names, CIN/LLPIN, similar names, filters, no matches, empty input and long input.
-- Test on mobile and desktop.
-- Check the browser console and run `npm run build`.
-- Export the actual AI chat(s) as Markdown into `ai-chats/`. Do not use an AI-generated reconstruction of the conversation.
-- Record the requested screen + face + voice walkthrough in your own words.
+The application works with a dataset of 600 fictional Indian company and LLP records.
+
+The dataset includes company identification and registration information used for searching, filtering, and displaying relevant results.
+
+## 🤖 AI-Assisted Development
+
+AI tools were used during development to support planning, implementation, debugging, and refinement.
+
+The development process involved reviewing generated suggestions, testing application behaviour, identifying issues, and making improvements.
+
+Actual AI conversation share links and unedited conversation exports are maintained separately in the `ai-chats/` directory as part of the project submission.
+
+## 🔍 Project Goals
+
+- Make company discovery easier and faster.
+- Support multiple search identifiers.
+- Handle spelling variations in search queries.
+- Help users distinguish between similar company records.
+- Provide a clean and accessible search experience.
+
+## 👨‍💻 Developer
+
+**Nischay Suman Achar**
+
+Final-Year Engineering Student
+
+[GitHub Profile](https://github.com/nischayskth-commits)
+
+---
+
+<p align="center">
+  <strong>FileSure — Find the right company, faster.</strong>
+</p>
