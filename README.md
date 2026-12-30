@@ -55,9 +55,20 @@ Users can search using a company's current name, former name, or CIN/LLPIN. The 
 
 https://filesure-company-search-rho-eight.vercel.app
 
-## 📸 Application Preview
+## 🖥️ Application Screenshots
 
-Add screenshots of your actual deployed application here.
+### 1. Main Dashboard
+
+The FileSure landing page with the company search interface.
+
+### 2. Company Search Results
+
+Displays the available company records, registration numbers, registered states and company statuses.
+
+### 3. Company Details
+
+Displays detailed information about a selected company, including its registration number, current status and registered state.
+
 
 <!-- Replace this section with screenshots once added to the repository. -->
 
