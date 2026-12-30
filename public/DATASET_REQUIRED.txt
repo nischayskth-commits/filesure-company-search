@@ -1,0 +1,2 @@
+Add the official companies.csv here as public/companies.csv for automatic loading.
+The project ZIP intentionally contains no fabricated company records.
